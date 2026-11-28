@@ -1,0 +1,10 @@
+## .NET build outputs
+bin/
+obj/
+publish/
+*.user
+.vs/
+
+## OS
+.DS_Store
+Thumbs.db
