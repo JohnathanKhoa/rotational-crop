@@ -75,6 +75,37 @@ terms to trip over — and 2.1.13 carries the security fixes for the
 vulnerability reported against 2.1.4. Pure managed code, no native
 dependencies, so the same project builds on Windows, macOS, and Linux.
 
+## Sampling the burst with SmolVLM2
+
+`sampler/sample.py` (Python, standard library only) is the next altitude of
+the instrument: it reads a rotcrop output directory's `manifest.json`, feeds
+each crop to SmolVLM2 with one fixed prompt at temperature 0, and writes
+`samples.json` beside the manifest — one record per crop (angle, file, model,
+quant, projector, prompt and response verbatim) plus a stability listing that
+compares each angle's response to the 0° baseline (same / different, listed
+not scored — no semantic-similarity claim).
+
+The model is [HuggingFaceTB/SmolVLM2-2.2B-Instruct](https://huggingface.co/HuggingFaceTB/SmolVLM2-2.2B-Instruct)
+(2.2B vision-language model, Apache 2.0), run through Ollama as the local
+model `smolvlm2-rotcrop`: the richardyoung Q4_K_M quant (1.0 GB) plus the
+ggml-org mmproj Q8_0 vision projector — the quant ships no projector, so
+without it Ollama serves the model text-only. See `sampler/Modelfile` for
+the exact composition. Model weights are never in this repo.
+
+```
+ollama create smolvlm2-rotcrop -f sampler/Modelfile
+python3 sampler/sample.py --dir samples/out
+```
+
+Sample run (Nov 29, 2026, on the 8 verified crops in `samples/out`):
+literal-text stability against the 0° baseline was 1/8 — only the baseline
+itself — but the subject was stable in all eight responses: the same black
+square throughout. The square/diamond flip follows the rotation
+geometrically (diamond at 45/135/225/315, square at 0/90/180/270), while
+position words proved unreliable and completeness varied by angle. Temperature
+0 is not byte-deterministic across runs (one word differed between the smoke
+test and the run), so re-runs should be compared as text.
+
 ## What it is not
 
 No model, no GUI, no video frames (static images only), no server, no cloud.

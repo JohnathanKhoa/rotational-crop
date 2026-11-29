@@ -8,3 +8,6 @@ publish/
 ## OS
 .DS_Store
 Thumbs.db
+
+## Model files (never committed — weights stay local)
+*.gguf

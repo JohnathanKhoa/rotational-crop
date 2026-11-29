@@ -1,0 +1,23 @@
+# SmolVLM2 for the rotational-crop sampler — local Ollama model.
+#
+# This is the exact file that ran the Nov 29, 2026 sample run.
+# FROM 1 is this box's Ollama blob-store path for
+# richardyoung/smolvlm2-2.2b-instruct — on another machine, replace
+# it with: FROM richardyoung/smolvlm2-2.2b-instruct
+# FROM 2 is the vision projector, downloaded from
+# https://huggingface.co/ggml-org/SmolVLM2-2.2B-Instruct-GGUF
+# (mmproj-SmolVLM2-2.2B-Instruct-Q8_0.gguf). Model weights are
+# never committed to the repo.
+#
+# The richardyoung Q4_K_M quant ships no vision projector, so the
+# registry model is text-only in Ollama ("model does not support
+# multimodal requests"). The projector comes from the official
+# ggml-org conversion (mmproj Q8_0); the language weights are still
+# the richardyoung Q4_K_M quant. Both files are local here.
+#
+# FROM 1: language model — the exact GGUF Ollama pulled for
+# richardyoung/smolvlm2-2.2b-instruct (blob sha256-51056918cc14).
+# FROM 2: vision projector (mmproj), added the same way Ollama
+# documents for vision models.
+FROM /home/hatch/.ollama/models/blobs/sha256-51056918cc1408777c29d0858337c17e84afb5a21d271f83b3d5a5915c5ad8e2
+FROM ./mmproj-SmolVLM2-2.2B-Instruct-Q8_0.gguf
