@@ -1,0 +1,288 @@
+{
+  "scoredAt": "2026-11-29T18:49:43-0800",
+  "runA": {
+    "file": "samples-run1.json",
+    "score": {
+      "n": 8,
+      "literalStability": "1/8",
+      "subjectStability": "8/8",
+      "meanCompleteness": 1.38,
+      "meanElapsedSeconds": 24.1,
+      "perAngle": [
+        {
+          "angle": 0,
+          "outputFile": "sample_a000.png",
+          "response": "A black square is located at the bottom left corner of the image.",
+          "literalSameAsBaseline": true,
+          "subjectHeld": true,
+          "markersNamed": [
+            "black square"
+          ],
+          "completeness": 1,
+          "elapsedSeconds": 1.9
+        },
+        {
+          "angle": 45,
+          "outputFile": "sample_a045.png",
+          "response": "A black diamond shape is on a white background.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": true,
+          "markersNamed": [
+            "black square"
+          ],
+          "completeness": 1,
+          "elapsedSeconds": 30.8
+        },
+        {
+          "angle": 90,
+          "outputFile": "sample_a090.png",
+          "response": "A black square is at the center of the image.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": true,
+          "markersNamed": [
+            "black square"
+          ],
+          "completeness": 1,
+          "elapsedSeconds": 32.3
+        },
+        {
+          "angle": 135,
+          "outputFile": "sample_a135.png",
+          "response": "The image is a black diamond shape on a white background.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": true,
+          "markersNamed": [
+            "black square"
+          ],
+          "completeness": 1,
+          "elapsedSeconds": 30.6
+        },
+        {
+          "angle": 180,
+          "outputFile": "sample_a180.png",
+          "response": "A blue circle, a green triangle, a black square, and a red square are arranged in a random pattern on a white background.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": true,
+          "markersNamed": [
+            "black square",
+            "red square",
+            "green triangle",
+            "blue circle"
+          ],
+          "completeness": 4,
+          "elapsedSeconds": 33.2
+        },
+        {
+          "angle": 225,
+          "outputFile": "sample_a225.png",
+          "response": "A black diamond shape is on a white background.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": true,
+          "markersNamed": [
+            "black square"
+          ],
+          "completeness": 1,
+          "elapsedSeconds": 1.4
+        },
+        {
+          "angle": 270,
+          "outputFile": "sample_a270.png",
+          "response": "A black square is at the bottom left corner of the image.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": true,
+          "markersNamed": [
+            "black square"
+          ],
+          "completeness": 1,
+          "elapsedSeconds": 31.0
+        },
+        {
+          "angle": 315,
+          "outputFile": "sample_a315.png",
+          "response": "A black diamond shape is on a white background.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": true,
+          "markersNamed": [
+            "black square"
+          ],
+          "completeness": 1,
+          "elapsedSeconds": 31.2
+        }
+      ]
+    }
+  },
+  "runB": {
+    "file": "samples-run2.json",
+    "score": {
+      "n": 8,
+      "literalStability": "1/8",
+      "subjectStability": "8/8",
+      "meanCompleteness": 1.38,
+      "meanElapsedSeconds": 29.7,
+      "perAngle": [
+        {
+          "angle": 0,
+          "outputFile": "sample_a000.png",
+          "response": "A black square is located in the bottom left corner of the image.",
+          "literalSameAsBaseline": true,
+          "subjectHeld": true,
+          "markersNamed": [
+            "black square"
+          ],
+          "completeness": 1,
+          "elapsedSeconds": 53.9
+        },
+        {
+          "angle": 45,
+          "outputFile": "sample_a045.png",
+          "response": "A black diamond shape is on a white background.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": true,
+          "markersNamed": [
+            "black square"
+          ],
+          "completeness": 1,
+          "elapsedSeconds": 30.7
+        },
+        {
+          "angle": 90,
+          "outputFile": "sample_a090.png",
+          "response": "A black square is at the center of the image.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": true,
+          "markersNamed": [
+            "black square"
+          ],
+          "completeness": 1,
+          "elapsedSeconds": 29.9
+        },
+        {
+          "angle": 135,
+          "outputFile": "sample_a135.png",
+          "response": "The image is a black diamond shape on a white background.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": true,
+          "markersNamed": [
+            "black square"
+          ],
+          "completeness": 1,
+          "elapsedSeconds": 30.9
+        },
+        {
+          "angle": 180,
+          "outputFile": "sample_a180.png",
+          "response": "A blue circle, a green triangle, a black square, and a red square are arranged in a random pattern on a white background.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": true,
+          "markersNamed": [
+            "black square",
+            "red square",
+            "green triangle",
+            "blue circle"
+          ],
+          "completeness": 4,
+          "elapsedSeconds": 34.8
+        },
+        {
+          "angle": 225,
+          "outputFile": "sample_a225.png",
+          "response": "A black diamond shape is on a white background.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": true,
+          "markersNamed": [
+            "black square"
+          ],
+          "completeness": 1,
+          "elapsedSeconds": 1.2
+        },
+        {
+          "angle": 270,
+          "outputFile": "sample_a270.png",
+          "response": "A black square is at the bottom left corner of the image.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": true,
+          "markersNamed": [
+            "black square"
+          ],
+          "completeness": 1,
+          "elapsedSeconds": 27.9
+        },
+        {
+          "angle": 315,
+          "outputFile": "sample_a315.png",
+          "response": "A black diamond shape is on a white background.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": true,
+          "markersNamed": [
+            "black square"
+          ],
+          "completeness": 1,
+          "elapsedSeconds": 28.1
+        }
+      ]
+    }
+  },
+  "comparison": {
+    "n": 8,
+    "literalSame": "7/8",
+    "subjectSame": "8/8",
+    "perAngle": [
+      {
+        "angle": 0,
+        "literalSameAsRunA": false,
+        "subjectSameAsRunA": true,
+        "responseRunA": "A black square is located at the bottom left corner of the image.",
+        "responseRunB": "A black square is located in the bottom left corner of the image."
+      },
+      {
+        "angle": 45,
+        "literalSameAsRunA": true,
+        "subjectSameAsRunA": true,
+        "responseRunA": "A black diamond shape is on a white background.",
+        "responseRunB": "A black diamond shape is on a white background."
+      },
+      {
+        "angle": 90,
+        "literalSameAsRunA": true,
+        "subjectSameAsRunA": true,
+        "responseRunA": "A black square is at the center of the image.",
+        "responseRunB": "A black square is at the center of the image."
+      },
+      {
+        "angle": 135,
+        "literalSameAsRunA": true,
+        "subjectSameAsRunA": true,
+        "responseRunA": "The image is a black diamond shape on a white background.",
+        "responseRunB": "The image is a black diamond shape on a white background."
+      },
+      {
+        "angle": 180,
+        "literalSameAsRunA": true,
+        "subjectSameAsRunA": true,
+        "responseRunA": "A blue circle, a green triangle, a black square, and a red square are arranged in a random pattern on a white background.",
+        "responseRunB": "A blue circle, a green triangle, a black square, and a red square are arranged in a random pattern on a white background."
+      },
+      {
+        "angle": 225,
+        "literalSameAsRunA": true,
+        "subjectSameAsRunA": true,
+        "responseRunA": "A black diamond shape is on a white background.",
+        "responseRunB": "A black diamond shape is on a white background."
+      },
+      {
+        "angle": 270,
+        "literalSameAsRunA": true,
+        "subjectSameAsRunA": true,
+        "responseRunA": "A black square is at the bottom left corner of the image.",
+        "responseRunB": "A black square is at the bottom left corner of the image."
+      },
+      {
+        "angle": 315,
+        "literalSameAsRunA": true,
+        "subjectSameAsRunA": true,
+        "responseRunA": "A black diamond shape is on a white background.",
+        "responseRunB": "A black diamond shape is on a white background."
+      }
+    ]
+  }
+}

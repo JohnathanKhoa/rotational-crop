@@ -106,6 +106,19 @@ position words proved unreliable and completeness varied by angle. Temperature
 0 is not byte-deterministic across runs (one word differed between the smoke
 test and the run), so re-runs should be compared as text.
 
+Metric experiment (Nov 29, 2026, `sampler/metric.py`): the same eight crops
+were sampled a second time and scored on three measures — literal stability,
+subject-identity stability (a square rotated 45° presents as a diamond, so
+"black diamond" counts as the same object), and completeness (how many of
+the four markers each response names). Literal stability was 1/8 in both
+runs; subject identity was 8/8 in both. Run to run, 7/8 responses were
+identical — the one change was a single word at 0° — and subject identity
+matched 8/8. Completeness was 1.38/4 in both runs, identical. The reading:
+literal text was the wrong metric; the subject is the signal, and temp-0
+drift is small and confined to wording. Every run appends one dated line
+to `sampler/runs.jsonl` — model, scores, timing, and an environment note —
+so the measurement compounds instead of relying on memory.
+
 ## What it is not
 
 No model, no GUI, no video frames (static images only), no server, no cloud.
