@@ -1,0 +1,88 @@
+{
+  "model": "google/siglip-base-patch16-224",
+  "modelRepo": "Xenova/siglip-base-patch16-224",
+  "modelFormat": "ONNX vision tower (onnx/vision_model.onnx), fp32",
+  "modelPath": "/home/hatch/workspace/siglip-lab/siglip-models/siglip-base-patch16-224/vision_model.onnx",
+  "modelSha256Prefix": "f89d41bac7f4d4b8",
+  "embedDim": 768,
+  "imageSize": 224,
+  "imageMean": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "imageStd": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "runtime": "ONNX Runtime CPU",
+  "threads": 2,
+  "baselineAngle": 0,
+  "measuredAt": "2026-11-30T06:50:47+0000",
+  "loadSeconds": 1.9,
+  "runtimeSeconds": 2.8,
+  "sanity": {
+    "check": "baseline crop embedded twice; cosine must be 1.0",
+    "baselineReEmbedCosine": 1.0,
+    "tolerance": 1e-06,
+    "passed": true
+  },
+  "perAngle": [
+    {
+      "angle": 0,
+      "outputFile": "sample_a000.png",
+      "cosineToBaseline": 1.0,
+      "elapsedSeconds": 0.3
+    },
+    {
+      "angle": 45,
+      "outputFile": "sample_a045.png",
+      "cosineToBaseline": 0.7639,
+      "elapsedSeconds": 0.3
+    },
+    {
+      "angle": 90,
+      "outputFile": "sample_a090.png",
+      "cosineToBaseline": 0.9702,
+      "elapsedSeconds": 0.4
+    },
+    {
+      "angle": 135,
+      "outputFile": "sample_a135.png",
+      "cosineToBaseline": 0.7347,
+      "elapsedSeconds": 0.4
+    },
+    {
+      "angle": 180,
+      "outputFile": "sample_a180.png",
+      "cosineToBaseline": 0.9819,
+      "elapsedSeconds": 0.4
+    },
+    {
+      "angle": 225,
+      "outputFile": "sample_a225.png",
+      "cosineToBaseline": 0.7347,
+      "elapsedSeconds": 0.5
+    },
+    {
+      "angle": 270,
+      "outputFile": "sample_a270.png",
+      "cosineToBaseline": 0.9825,
+      "elapsedSeconds": 0.3
+    },
+    {
+      "angle": 315,
+      "outputFile": "sample_a315.png",
+      "cosineToBaseline": 0.7707,
+      "elapsedSeconds": 0.3
+    }
+  ],
+  "summary": {
+    "n": 8,
+    "meanCosineToBaseline": 0.8673,
+    "minCosineToBaseline": 0.7347,
+    "maxCosineToBaseline": 1.0,
+    "meanElapsedSeconds": 0.4
+  }
+}

@@ -128,6 +128,21 @@ eight angles the model retreats to a generic description naming no
 subject, and at 45° it names the occluder as the subject. The easy
 sample's 8/8 was the toy being too easy, not the model being robust.
 
+SigLIP similarity instrument (Nov 29, 2026, `sampler/siglip.py`): a
+second witness on the same bursts — instead of asking a VLM to describe
+each crop, it embeds each crop with SigLIP
+(`google/siglip-base-patch16-224`, Xenova ONNX export, vision tower
+only, CPU) and scores cosine similarity to the 0° baseline. It runs a
+burst in under 3 seconds. The easy burst scored mean 0.8673, the hard
+burst mean 0.9571 — the hard image looks *more* like itself at every
+angle than the easy one does, while its readable subject breaks (3/8
+vs 8/8 in text). The embedding is a coarse global-appearance measure:
+a 45° rotation of a sparse image changes the global layout more than
+adding five shapes to a busy one. So cosine similarity measures
+appearance stability, not subject identity, and its honest use is as
+an appearance-stability control. Weights live outside the repo; see
+the script header for the download path.
+
 ## What it is not
 
 No model, no GUI, no video frames (static images only), no server, no cloud.
