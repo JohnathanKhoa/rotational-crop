@@ -119,6 +119,15 @@ drift is small and confined to wording. Every run appends one dated line
 to `sampler/runs.jsonl` — model, scores, timing, and an environment note —
 so the measurement compounds instead of relying on memory.
 
+Harder sample (Nov 29, 2026, `samples/make_sample_hard.py`): the same
+four markers in the same positions, plus three occluders (yellow over the
+red square, purple over the green triangle, orange over the blue circle)
+and two distractors (a magenta diamond and a cyan bar). Subject identity
+fell from 8/8 to 3/8 and completeness from 1.38/4 to 0.38/4 — in five of
+eight angles the model retreats to a generic description naming no
+subject, and at 45° it names the occluder as the subject. The easy
+sample's 8/8 was the toy being too easy, not the model being robust.
+
 ## What it is not
 
 No model, no GUI, no video frames (static images only), no server, no cloud.

@@ -1,0 +1,101 @@
+{
+  "scoredAt": "2026-11-29T20:10:45-0800",
+  "runA": {
+    "file": "samples.json",
+    "score": {
+      "n": 8,
+      "literalStability": "2/8",
+      "subjectStability": "3/8",
+      "meanCompleteness": 0.38,
+      "meanElapsedSeconds": 32.4,
+      "perAngle": [
+        {
+          "angle": 0,
+          "outputFile": "sample-hard_a000.png",
+          "response": "A colorful abstract painting with various shapes and colors is displayed on a white background.",
+          "literalSameAsBaseline": true,
+          "subjectHeld": false,
+          "markersNamed": [],
+          "completeness": 0,
+          "elapsedSeconds": 53.3
+        },
+        {
+          "angle": 45,
+          "outputFile": "sample-hard_a045.png",
+          "response": "A yellow diamond shape is located at the top left corner of the image.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": false,
+          "markersNamed": [],
+          "completeness": 0,
+          "elapsedSeconds": 28.5
+        },
+        {
+          "angle": 90,
+          "outputFile": "sample-hard_a090.png",
+          "response": "A colorful abstract painting with various shapes and colors is displayed on a white background.",
+          "literalSameAsBaseline": true,
+          "subjectHeld": false,
+          "markersNamed": [],
+          "completeness": 0,
+          "elapsedSeconds": 28.9
+        },
+        {
+          "angle": 135,
+          "outputFile": "sample-hard_a135.png",
+          "response": "A black diamond is on a white background.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": true,
+          "markersNamed": [
+            "black square"
+          ],
+          "completeness": 1,
+          "elapsedSeconds": 28.0
+        },
+        {
+          "angle": 180,
+          "outputFile": "sample-hard_a180.png",
+          "response": "A colorful geometric pattern is displayed on a white background.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": false,
+          "markersNamed": [],
+          "completeness": 0,
+          "elapsedSeconds": 32.1
+        },
+        {
+          "angle": 225,
+          "outputFile": "sample-hard_a225.png",
+          "response": "A black square is on the bottom right of a white background.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": true,
+          "markersNamed": [
+            "black square"
+          ],
+          "completeness": 1,
+          "elapsedSeconds": 29.3
+        },
+        {
+          "angle": 270,
+          "outputFile": "sample-hard_a270.png",
+          "response": "A colorful abstract image with various shapes and colors is displayed on a white background.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": false,
+          "markersNamed": [],
+          "completeness": 0,
+          "elapsedSeconds": 30.8
+        },
+        {
+          "angle": 315,
+          "outputFile": "sample-hard_a315.png",
+          "response": "A black square is on a white background.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": true,
+          "markersNamed": [
+            "black square"
+          ],
+          "completeness": 1,
+          "elapsedSeconds": 28.2
+        }
+      ]
+    }
+  }
+}

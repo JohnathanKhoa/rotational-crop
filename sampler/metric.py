@@ -21,12 +21,12 @@ which is the temp-0 drift measurement: temperature 0 plus a fixed seed
 reduces variance but does not guarantee byte-identical output.
 
 Every scored run appends one line to runs.jsonl beside this script:
-run id, timestamp, model, prompt, temperature, seed, the three scores,
-mean seconds per crop, and an environment note (server state, binary
-provenance). That log is the schedule measurement — one dated line per
-run, compounding over time, so admission and eviction decisions in the
-lab (which runs get kept, which get re-run) leave a trace instead of
-relying on memory.
+run id, sample name, timestamp, model, prompt, temperature, seed, the
+three scores, mean seconds per crop, and an environment note (server
+state, binary provenance). That log is the schedule measurement — one
+dated line per run, compounding over time, so admission and eviction
+decisions in the lab (which runs get kept, which get re-run) leave a
+trace instead of relying on memory.
 
 Usage:
     python3 metric.py samples-run1.json
@@ -144,6 +144,8 @@ def main():
                     help="second samples file (later run, for comparison)")
     ap.add_argument("--run-id", default=None,
                     help="id for the runs.jsonl line (default: samples file stem)")
+    ap.add_argument("--sample", default="sample",
+                    help="sample name for the runs.jsonl line")
     ap.add_argument("--env-note", default="",
                     help="environment note for the runs.jsonl line")
     ap.add_argument("--out", default=None,
@@ -171,6 +173,7 @@ def main():
     scored = report["runB"]["score"] if "runB" in report else report["runA"]["score"]
     log_line = {
         "runId": run_id,
+        "sample": args.sample,
         "timestamp": report["scoredAt"],
         "model": doc_a.get("model"),
         "quant": doc_a.get("quant"),
