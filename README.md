@@ -143,6 +143,19 @@ appearance stability, not subject identity, and its honest use is as
 an appearance-stability control. Weights live outside the repo; see
 the script header for the download path.
 
+Medium sample (Nov 29, 2026, `samples/make_sample_medium.py`): the
+hard sample minus the distractors — same markers, same three
+occluders, no magenta diamond, no cyan bar. Run 1 scored subject
+1/8, which looked like it landed below the hard sample's 3/8; run 2
+scored 3/8, the same as hard. Run to run, literal text matched 4/8
+and subject identity 6/8 — noisier than the easy sample's 7/8 — so
+the 1/8 was run noise, not a real ordering: the occluders alone
+break subject identity to the same level as occluders plus
+distractors, and the distractors add nothing measurable. Run 2 also
+ran in 19 seconds against run 1's 3m40s, warm model against cold
+load. SigLIP on the medium burst: mean 0.9421, between easy
+(0.8673) and hard (0.9571).
+
 ## What it is not
 
 No model, no GUI, no video frames (static images only), no server, no cloud.

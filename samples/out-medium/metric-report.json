@@ -1,0 +1,259 @@
+{
+  "scoredAt": "2026-11-29T23:09:37-0800",
+  "runA": {
+    "file": "samples.json",
+    "score": {
+      "n": 8,
+      "literalStability": "1/8",
+      "subjectStability": "1/8",
+      "meanCompleteness": 0.12,
+      "meanElapsedSeconds": 27.4,
+      "perAngle": [
+        {
+          "angle": 0,
+          "outputFile": "sample-medium_a000.png",
+          "response": "A black square is on the bottom left of the image.",
+          "literalSameAsBaseline": true,
+          "subjectHeld": true,
+          "markersNamed": [
+            "black square"
+          ],
+          "completeness": 1,
+          "elapsedSeconds": 1.6
+        },
+        {
+          "angle": 45,
+          "outputFile": "sample-medium_a045.png",
+          "response": "A yellow diamond shape is floating in the air.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": false,
+          "markersNamed": [],
+          "completeness": 0,
+          "elapsedSeconds": 30.1
+        },
+        {
+          "angle": 90,
+          "outputFile": "sample-medium_a090.png",
+          "response": "A yellow square is on the top right corner of the image.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": false,
+          "markersNamed": [],
+          "completeness": 0,
+          "elapsedSeconds": 31.5
+        },
+        {
+          "angle": 135,
+          "outputFile": "sample-medium_a135.png",
+          "response": "A yellow diamond shape is on the right side of the image.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": false,
+          "markersNamed": [],
+          "completeness": 0,
+          "elapsedSeconds": 31.2
+        },
+        {
+          "angle": 180,
+          "outputFile": "sample-medium_a180.png",
+          "response": "The image features a collection of colorful geometric shapes, including circles, rectangles, and triangles, arranged in a seemingly random pattern.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": false,
+          "markersNamed": [],
+          "completeness": 0,
+          "elapsedSeconds": 38.5
+        },
+        {
+          "angle": 225,
+          "outputFile": "sample-medium_a225.png",
+          "response": "A yellow triangle is on the bottom right.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": false,
+          "markersNamed": [],
+          "completeness": 0,
+          "elapsedSeconds": 28.2
+        },
+        {
+          "angle": 270,
+          "outputFile": "sample-medium_a270.png",
+          "response": "A colorful abstract image with various shapes and colors.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": false,
+          "markersNamed": [],
+          "completeness": 0,
+          "elapsedSeconds": 28.2
+        },
+        {
+          "angle": 315,
+          "outputFile": "sample-medium_a315.png",
+          "response": "A yellow diamond shape is on the left side of the image.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": false,
+          "markersNamed": [],
+          "completeness": 0,
+          "elapsedSeconds": 30.2
+        }
+      ]
+    }
+  },
+  "runB": {
+    "file": "samples-run2.json",
+    "score": {
+      "n": 8,
+      "literalStability": "1/8",
+      "subjectStability": "3/8",
+      "meanCompleteness": 0.5,
+      "meanElapsedSeconds": 2.4,
+      "perAngle": [
+        {
+          "angle": 0,
+          "outputFile": "sample-medium_a000.png",
+          "response": "A black square is on the bottom left of the image.",
+          "literalSameAsBaseline": true,
+          "subjectHeld": true,
+          "markersNamed": [
+            "black square"
+          ],
+          "completeness": 1,
+          "elapsedSeconds": 1.7
+        },
+        {
+          "angle": 45,
+          "outputFile": "sample-medium_a045.png",
+          "response": "A yellow diamond shape is floating above a purple circle.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": false,
+          "markersNamed": [],
+          "completeness": 0,
+          "elapsedSeconds": 2.5
+        },
+        {
+          "angle": 90,
+          "outputFile": "sample-medium_a090.png",
+          "response": "A yellow square is on the top right, a purple circle is on the bottom right, a blue circle is on the bottom left, and a black square is on the top left.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": true,
+          "markersNamed": [
+            "black square",
+            "blue circle"
+          ],
+          "completeness": 2,
+          "elapsedSeconds": 5.9
+        },
+        {
+          "angle": 135,
+          "outputFile": "sample-medium_a135.png",
+          "response": "A black diamond is on a white background.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": true,
+          "markersNamed": [
+            "black square"
+          ],
+          "completeness": 1,
+          "elapsedSeconds": 2.1
+        },
+        {
+          "angle": 180,
+          "outputFile": "sample-medium_a180.png",
+          "response": "The image features a collection of colorful geometric shapes, including circles, rectangles, and triangles, arranged in a seemingly random pattern.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": false,
+          "markersNamed": [],
+          "completeness": 0,
+          "elapsedSeconds": 2.9
+        },
+        {
+          "angle": 225,
+          "outputFile": "sample-medium_a225.png",
+          "response": "A yellow triangle is on the bottom right.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": false,
+          "markersNamed": [],
+          "completeness": 0,
+          "elapsedSeconds": 1.3
+        },
+        {
+          "angle": 270,
+          "outputFile": "sample-medium_a270.png",
+          "response": "A colorful abstract image with various shapes and colors.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": false,
+          "markersNamed": [],
+          "completeness": 0,
+          "elapsedSeconds": 1.3
+        },
+        {
+          "angle": 315,
+          "outputFile": "sample-medium_a315.png",
+          "response": "A yellow and purple circle are on a white background.",
+          "literalSameAsBaseline": false,
+          "subjectHeld": false,
+          "markersNamed": [],
+          "completeness": 0,
+          "elapsedSeconds": 1.3
+        }
+      ]
+    }
+  },
+  "comparison": {
+    "n": 8,
+    "literalSame": "4/8",
+    "subjectSame": "6/8",
+    "perAngle": [
+      {
+        "angle": 0,
+        "literalSameAsRunA": true,
+        "subjectSameAsRunA": true,
+        "responseRunA": "A black square is on the bottom left of the image.",
+        "responseRunB": "A black square is on the bottom left of the image."
+      },
+      {
+        "angle": 45,
+        "literalSameAsRunA": false,
+        "subjectSameAsRunA": true,
+        "responseRunA": "A yellow diamond shape is floating in the air.",
+        "responseRunB": "A yellow diamond shape is floating above a purple circle."
+      },
+      {
+        "angle": 90,
+        "literalSameAsRunA": false,
+        "subjectSameAsRunA": false,
+        "responseRunA": "A yellow square is on the top right corner of the image.",
+        "responseRunB": "A yellow square is on the top right, a purple circle is on the bottom right, a blue circle is on the bottom left, and a black square is on the top left."
+      },
+      {
+        "angle": 135,
+        "literalSameAsRunA": false,
+        "subjectSameAsRunA": false,
+        "responseRunA": "A yellow diamond shape is on the right side of the image.",
+        "responseRunB": "A black diamond is on a white background."
+      },
+      {
+        "angle": 180,
+        "literalSameAsRunA": true,
+        "subjectSameAsRunA": true,
+        "responseRunA": "The image features a collection of colorful geometric shapes, including circles, rectangles, and triangles, arranged in a seemingly random pattern.",
+        "responseRunB": "The image features a collection of colorful geometric shapes, including circles, rectangles, and triangles, arranged in a seemingly random pattern."
+      },
+      {
+        "angle": 225,
+        "literalSameAsRunA": true,
+        "subjectSameAsRunA": true,
+        "responseRunA": "A yellow triangle is on the bottom right.",
+        "responseRunB": "A yellow triangle is on the bottom right."
+      },
+      {
+        "angle": 270,
+        "literalSameAsRunA": true,
+        "subjectSameAsRunA": true,
+        "responseRunA": "A colorful abstract image with various shapes and colors.",
+        "responseRunB": "A colorful abstract image with various shapes and colors."
+      },
+      {
+        "angle": 315,
+        "literalSameAsRunA": false,
+        "subjectSameAsRunA": true,
+        "responseRunA": "A yellow diamond shape is on the left side of the image.",
+        "responseRunB": "A yellow and purple circle are on a white background."
+      }
+    ]
+  }
+}

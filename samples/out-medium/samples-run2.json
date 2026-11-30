@@ -1,0 +1,158 @@
+{
+  "model": "HuggingFaceTB/SmolVLM2-2.2B-Instruct",
+  "quant": "Q4_K_M",
+  "projector": "ggml-org mmproj Q8_0",
+  "runtimeModel": "smolvlm2-rotcrop",
+  "prompt": "Describe this image in one sentence, naming the main subject and its orientation.",
+  "temperature": 0.0,
+  "seed": 0,
+  "baselineAngle": 0,
+  "samples": [
+    {
+      "angle": 0,
+      "outputFile": "sample-medium_a000.png",
+      "model": "HuggingFaceTB/SmolVLM2-2.2B-Instruct",
+      "quant": "Q4_K_M",
+      "projector": "ggml-org mmproj Q8_0",
+      "runtimeModel": "smolvlm2-rotcrop",
+      "prompt": "Describe this image in one sentence, naming the main subject and its orientation.",
+      "response": "A black square is on the bottom left of the image.",
+      "temperature": 0.0,
+      "seed": 0,
+      "elapsedSeconds": 1.7
+    },
+    {
+      "angle": 45,
+      "outputFile": "sample-medium_a045.png",
+      "model": "HuggingFaceTB/SmolVLM2-2.2B-Instruct",
+      "quant": "Q4_K_M",
+      "projector": "ggml-org mmproj Q8_0",
+      "runtimeModel": "smolvlm2-rotcrop",
+      "prompt": "Describe this image in one sentence, naming the main subject and its orientation.",
+      "response": "A yellow diamond shape is floating above a purple circle.",
+      "temperature": 0.0,
+      "seed": 0,
+      "elapsedSeconds": 2.5
+    },
+    {
+      "angle": 90,
+      "outputFile": "sample-medium_a090.png",
+      "model": "HuggingFaceTB/SmolVLM2-2.2B-Instruct",
+      "quant": "Q4_K_M",
+      "projector": "ggml-org mmproj Q8_0",
+      "runtimeModel": "smolvlm2-rotcrop",
+      "prompt": "Describe this image in one sentence, naming the main subject and its orientation.",
+      "response": "A yellow square is on the top right, a purple circle is on the bottom right, a blue circle is on the bottom left, and a black square is on the top left.",
+      "temperature": 0.0,
+      "seed": 0,
+      "elapsedSeconds": 5.9
+    },
+    {
+      "angle": 135,
+      "outputFile": "sample-medium_a135.png",
+      "model": "HuggingFaceTB/SmolVLM2-2.2B-Instruct",
+      "quant": "Q4_K_M",
+      "projector": "ggml-org mmproj Q8_0",
+      "runtimeModel": "smolvlm2-rotcrop",
+      "prompt": "Describe this image in one sentence, naming the main subject and its orientation.",
+      "response": "A black diamond is on a white background.",
+      "temperature": 0.0,
+      "seed": 0,
+      "elapsedSeconds": 2.1
+    },
+    {
+      "angle": 180,
+      "outputFile": "sample-medium_a180.png",
+      "model": "HuggingFaceTB/SmolVLM2-2.2B-Instruct",
+      "quant": "Q4_K_M",
+      "projector": "ggml-org mmproj Q8_0",
+      "runtimeModel": "smolvlm2-rotcrop",
+      "prompt": "Describe this image in one sentence, naming the main subject and its orientation.",
+      "response": "The image features a collection of colorful geometric shapes, including circles, rectangles, and triangles, arranged in a seemingly random pattern.",
+      "temperature": 0.0,
+      "seed": 0,
+      "elapsedSeconds": 2.9
+    },
+    {
+      "angle": 225,
+      "outputFile": "sample-medium_a225.png",
+      "model": "HuggingFaceTB/SmolVLM2-2.2B-Instruct",
+      "quant": "Q4_K_M",
+      "projector": "ggml-org mmproj Q8_0",
+      "runtimeModel": "smolvlm2-rotcrop",
+      "prompt": "Describe this image in one sentence, naming the main subject and its orientation.",
+      "response": "A yellow triangle is on the bottom right.",
+      "temperature": 0.0,
+      "seed": 0,
+      "elapsedSeconds": 1.3
+    },
+    {
+      "angle": 270,
+      "outputFile": "sample-medium_a270.png",
+      "model": "HuggingFaceTB/SmolVLM2-2.2B-Instruct",
+      "quant": "Q4_K_M",
+      "projector": "ggml-org mmproj Q8_0",
+      "runtimeModel": "smolvlm2-rotcrop",
+      "prompt": "Describe this image in one sentence, naming the main subject and its orientation.",
+      "response": "A colorful abstract image with various shapes and colors.",
+      "temperature": 0.0,
+      "seed": 0,
+      "elapsedSeconds": 1.3
+    },
+    {
+      "angle": 315,
+      "outputFile": "sample-medium_a315.png",
+      "model": "HuggingFaceTB/SmolVLM2-2.2B-Instruct",
+      "quant": "Q4_K_M",
+      "projector": "ggml-org mmproj Q8_0",
+      "runtimeModel": "smolvlm2-rotcrop",
+      "prompt": "Describe this image in one sentence, naming the main subject and its orientation.",
+      "response": "A yellow and purple circle are on a white background.",
+      "temperature": 0.0,
+      "seed": 0,
+      "elapsedSeconds": 1.3
+    }
+  ],
+  "stability": [
+    {
+      "angle": 0,
+      "outputFile": "sample-medium_a000.png",
+      "sameAsBaseline": true
+    },
+    {
+      "angle": 45,
+      "outputFile": "sample-medium_a045.png",
+      "sameAsBaseline": false
+    },
+    {
+      "angle": 90,
+      "outputFile": "sample-medium_a090.png",
+      "sameAsBaseline": false
+    },
+    {
+      "angle": 135,
+      "outputFile": "sample-medium_a135.png",
+      "sameAsBaseline": false
+    },
+    {
+      "angle": 180,
+      "outputFile": "sample-medium_a180.png",
+      "sameAsBaseline": false
+    },
+    {
+      "angle": 225,
+      "outputFile": "sample-medium_a225.png",
+      "sameAsBaseline": false
+    },
+    {
+      "angle": 270,
+      "outputFile": "sample-medium_a270.png",
+      "sameAsBaseline": false
+    },
+    {
+      "angle": 315,
+      "outputFile": "sample-medium_a315.png",
+      "sameAsBaseline": false
+    }
+  ]
+}

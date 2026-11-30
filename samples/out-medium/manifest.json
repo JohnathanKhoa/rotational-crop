@@ -1,0 +1,138 @@
+[
+  {
+    "source": "sample-medium.png",
+    "sourceSha256": "c81f63012e9925feabfda798d98a25bc6c5604cd438947b6719b23ecf3f716d3",
+    "angle": 0,
+    "crop": {
+      "x": 0,
+      "y": 0,
+      "width": 512,
+      "height": 512
+    },
+    "outputSize": {
+      "width": 512,
+      "height": 512
+    },
+    "outputFile": "sample-medium_a000.png",
+    "outputSha256": "7643b427df5ecc2ec86905332cc9c5efda830558721f58aedeac703bf5e01e37"
+  },
+  {
+    "source": "sample-medium.png",
+    "sourceSha256": "c81f63012e9925feabfda798d98a25bc6c5604cd438947b6719b23ecf3f716d3",
+    "angle": 45,
+    "crop": {
+      "x": 256,
+      "y": 256,
+      "width": 512,
+      "height": 512
+    },
+    "outputSize": {
+      "width": 512,
+      "height": 512
+    },
+    "outputFile": "sample-medium_a045.png",
+    "outputSha256": "a25080ca3d60b15c4c9d0f2a92dd6dbe8e385b2164e7f0d7b2b8251f38a5c1d8"
+  },
+  {
+    "source": "sample-medium.png",
+    "sourceSha256": "c81f63012e9925feabfda798d98a25bc6c5604cd438947b6719b23ecf3f716d3",
+    "angle": 90,
+    "crop": {
+      "x": 0,
+      "y": 0,
+      "width": 512,
+      "height": 512
+    },
+    "outputSize": {
+      "width": 512,
+      "height": 512
+    },
+    "outputFile": "sample-medium_a090.png",
+    "outputSha256": "5767def76186462fc3251a34c1d05ddbd5ed74676a0fd76c9bf8846756f50ce5"
+  },
+  {
+    "source": "sample-medium.png",
+    "sourceSha256": "c81f63012e9925feabfda798d98a25bc6c5604cd438947b6719b23ecf3f716d3",
+    "angle": 135,
+    "crop": {
+      "x": 256,
+      "y": 256,
+      "width": 512,
+      "height": 512
+    },
+    "outputSize": {
+      "width": 512,
+      "height": 512
+    },
+    "outputFile": "sample-medium_a135.png",
+    "outputSha256": "072e3ca2c8e38df65ac081f2f6b07f2906c7dc1beea29eda2ea699cb8bdc1f80"
+  },
+  {
+    "source": "sample-medium.png",
+    "sourceSha256": "c81f63012e9925feabfda798d98a25bc6c5604cd438947b6719b23ecf3f716d3",
+    "angle": 180,
+    "crop": {
+      "x": 0,
+      "y": 0,
+      "width": 512,
+      "height": 512
+    },
+    "outputSize": {
+      "width": 512,
+      "height": 512
+    },
+    "outputFile": "sample-medium_a180.png",
+    "outputSha256": "f03acdc0fe5bc26b1b5f8f8b3751383a3b8cbc76edb5b0ebd81d555e5976ca64"
+  },
+  {
+    "source": "sample-medium.png",
+    "sourceSha256": "c81f63012e9925feabfda798d98a25bc6c5604cd438947b6719b23ecf3f716d3",
+    "angle": 225,
+    "crop": {
+      "x": 256,
+      "y": 256,
+      "width": 512,
+      "height": 512
+    },
+    "outputSize": {
+      "width": 512,
+      "height": 512
+    },
+    "outputFile": "sample-medium_a225.png",
+    "outputSha256": "2b7d6b8250e680e9f02e98179199f76dc2f11d329c6239d173efacaa268f8229"
+  },
+  {
+    "source": "sample-medium.png",
+    "sourceSha256": "c81f63012e9925feabfda798d98a25bc6c5604cd438947b6719b23ecf3f716d3",
+    "angle": 270,
+    "crop": {
+      "x": 0,
+      "y": 0,
+      "width": 512,
+      "height": 512
+    },
+    "outputSize": {
+      "width": 512,
+      "height": 512
+    },
+    "outputFile": "sample-medium_a270.png",
+    "outputSha256": "9475183432a1ac5855cc09fa93e48bccdfb92eefa56b4e44a1f135c70982b275"
+  },
+  {
+    "source": "sample-medium.png",
+    "sourceSha256": "c81f63012e9925feabfda798d98a25bc6c5604cd438947b6719b23ecf3f716d3",
+    "angle": 315,
+    "crop": {
+      "x": 256,
+      "y": 256,
+      "width": 512,
+      "height": 512
+    },
+    "outputSize": {
+      "width": 512,
+      "height": 512
+    },
+    "outputFile": "sample-medium_a315.png",
+    "outputSha256": "4f397d6eb3a3a1bfce3de849fe1f1dc1a196f8fb1adc442fab0927977e3e2f28"
+  }
+]
